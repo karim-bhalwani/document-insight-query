@@ -1,5 +1,13 @@
 # MedIQ - Medical Document Intelligence Platform
 
+[![Python 3.12+](https://img.shields.io/badge/python-3.12+-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Engine: Microsoft Presidio](https://img.shields.io/badge/Engine-Microsoft%20Presidio-brightgreen)](https://github.com/microsoft/presidio)
+[![NLP: spaCy](https://img.shields.io/badge/NLP-spaCy-blueviolet)](https://spacy.io/)
+[![Azure OpenAI](https://img.shields.io/badge/Azure-OpenAI%20GPT--4.1-0078D4)](https://azure.microsoft.com/en-us/products/ai-services/openai-service/)
+[![Framework: FastAPI](https://img.shields.io/badge/Framework-FastAPI-009688)](https://fastapi.tiangolo.com/)
+[![LangSmith](https://img.shields.io/badge/Observability-LangSmith-00d084)](https://smith.langchain.com/)
+
 ## Quick Overview
 
 MedIQ (Medical Insight & Query) is an enterprise-grade, privacy-first medical document intelligence platform that transforms unstructured medical records into actionable insights through two primary capabilities:
